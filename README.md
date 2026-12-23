@@ -7,6 +7,7 @@
 </p>
 
 ### 🛠️ What I like to do
+<img align="right" src="husse.gif" alt="Wrooom" width="200" />
 
 - 🏍️ **Drive mopeds (most of the time broken)** I currently have a Husqvarna WR 125 (1993), piece of shit
 - 🎮 **Play some games** I like to play videogames
