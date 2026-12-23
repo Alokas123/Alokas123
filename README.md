@@ -23,15 +23,11 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alokas123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alokas123&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Alokas123&theme=tokyo-night&hide_border=true" alt="Activity graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Alokas123&theme=tokyonight&no-frame=true&column=4" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/mtm-badge?profile=Alokas123&style=for-the-badge&color=1c94d3" alt="Profile views" />
+  <img src="https://vbr.nathanchung.dev/badge?page_id=alokas123-visitors&color=1c94d3&lcolor=161b22&style=for-the-badge" alt="Visitor count" />
 </p>
 
 ---
