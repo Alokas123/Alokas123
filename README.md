@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=17yo+from+Vantaa%2C+Finland;Into+AI+development+%26+code+optimization;Also+likes+everything+that+goes+fast...;Wrooom+%3AD" alt="Typing SVG" />
-
 <p align="center">
   <img src="husse.gif" alt="Wrooom" width="400" />
 </p>
