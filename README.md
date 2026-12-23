@@ -1,9 +1,4 @@
-## Hi there 👋
-
-<p align="center">
-  <img src="husse.gif" alt="Wrooom" width="400" />
-</p>
-
+## <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Hello+there!;Im+17yo+from+Vantaa%2C+Finland;Into+AI+development+%26+code+optimization;I+like+everything+that+goes+fast...;Wrooom+%3AD" alt="Typing SVG" />
 ### 🛠️ What I like to do
 <img align="right" src="husse.gif" alt="Wrooom" width="200" />
 
